@@ -1,0 +1,286 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    border: 1px solid rgba(191, 134, 248, 0.29);
+    margin: 10px ;
+    padding: 10px;
+}
+.main{
+    margin-top: 60px;
+    text-align: center;
+    margin-bottom: 130px;
+    h1{
+        font-size:50px;
+        background: linear-gradient(#9d9fa0, #410293);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+    }
+    p{
+        font-size: 20px;
+        color: rgb(165, 167, 168);
+    }
+}
+/* Card One */
+.container_card{
+   display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); 
+    /* grid-template-rows:repeat(2 , minmax(250px,1fr)) ; */
+    gap: 25px;
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.card1{
+        max-width: 400px;
+        background-color: #ffffff;
+        border-radius: 16px;
+        overflow: hidden; /* تقص أطراف الصورة الخارجية */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        margin: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 30px;
+    }
+    h3{
+        padding: 14px;
+        font-weight: bold;
+        background: repeating-linear-gradient(to right ,rgb(166, 93, 239), rgb(77, 24, 239));
+        border-radius: 30px;
+        font-size: 15px;
+        color: #e4e1e1;
+        margin: 10px;
+        max-width: 150px;
+    }
+    .par1{
+        margin: 10px;
+        padding: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    p{
+        margin: 10px;
+        padding: 10px;
+        font-size: 17px;
+    }
+    
+}
+
+/* Card Two */
+.card2{
+        max-width: 400px;
+        background-color: #ffffff;
+        border-radius: 16px;
+        overflow: hidden; /* تقص أطراف الصورة الخارجية */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        margin: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 30px;
+    }
+    h3{
+        padding: 14px;
+        font-weight: bold;
+        background: repeating-linear-gradient(to right ,rgb(166, 93, 239), rgb(77, 24, 239));
+        border-radius: 30px;
+        font-size: 15px;
+        color: #e4e1e1;
+        margin: 10px;
+        max-width: 150px;
+    }
+    .par2{
+        margin: 10px;
+        padding: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    p{
+        margin: 10px;
+        padding: 10px;
+        font-size: 17px;
+    }
+    
+}
+
+/* Card Three */
+.card3{
+        max-width: 400px;
+        background-color: #ffffff;
+        border-radius: 16px;
+        overflow: hidden; /* تقص أطراف الصورة الخارجية */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        margin: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 30px;
+    }
+    h3{
+        padding: 14px;
+        font-weight: bold;
+        background: repeating-linear-gradient(to right ,rgb(166, 93, 239), rgb(77, 24, 239));
+        border-radius: 30px;
+        font-size: 15px;
+        color: #e4e1e1;
+        margin: 10px;
+        max-width: 150px;
+    }
+    .par3{
+        margin: 10px;
+        padding: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    p{
+        margin: 10px;
+        padding: 10px;
+        font-size: 17px;
+    }
+    
+}
+
+/* Card Four */
+.card4{
+        max-width: 400px;
+        background-color: #ffffff;
+        border-radius: 16px;
+        overflow: hidden; /* تقص أطراف الصورة الخارجية */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        margin: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 30px;
+    }
+    h3{
+        padding: 14px;
+        font-weight: bold;
+        background: repeating-linear-gradient(to right ,rgb(166, 93, 239), rgb(77, 24, 239));
+        border-radius: 30px;
+        font-size: 15px;
+        color: #e4e1e1;
+        margin: 10px;
+        max-width: 150px;
+    }
+    .par4{
+        margin: 10px;
+        padding: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    p{
+        margin: 10px;
+        padding: 10px;
+        font-size: 17px;
+    }
+    
+}
+
+/* Card Five */
+.card5{
+        max-width: 400px;
+        background-color: #ffffff;
+        border-radius: 16px;
+        overflow: hidden; /* تقص أطراف الصورة الخارجية */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        margin: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 30px;
+    }
+    h3{
+        padding: 14px;
+        font-weight: bold;
+        background: repeating-linear-gradient(to right ,rgb(166, 93, 239), rgb(77, 24, 239));
+        border-radius: 30px;
+        font-size: 15px;
+        color: #e4e1e1;
+        margin: 10px;
+        max-width: 150px;
+    }
+    .par5{
+        margin: 10px;
+        padding: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    p{
+        margin: 10px;
+        padding: 10px;
+        font-size: 17px;
+    }
+    
+}
+
+/* Card Six */
+.card6{
+        max-width: 400px;
+        background-color: #ffffff;
+        border-radius: 16px;
+        overflow: hidden; /* تقص أطراف الصورة الخارجية */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        margin: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 30px;
+    }
+    h3{
+        padding: 14px;
+        font-weight: bold;
+        background: repeating-linear-gradient(to right ,rgb(166, 93, 239), rgb(77, 24, 239));
+        border-radius: 30px;
+        font-size: 15px;
+        color: #e4e1e1;
+        margin: 10px;
+        max-width: 150px;
+    }
+    .par6{
+        margin: 10px;
+        padding: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    p{
+        margin: 10px;
+        padding: 10px;
+        font-size: 17px;
+    }
+    
+}
+.card1:hover, .card2:hover, .card3:hover, .card4:hover, .card5:hover, .card6:hover{
+    transform: scale(1.1);
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .cards-container {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+}
