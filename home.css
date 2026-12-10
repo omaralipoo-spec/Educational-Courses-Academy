@@ -1,0 +1,383 @@
+/* ==========================================================
+   DevAcademy - Home Page Styles
+   Sections:
+     1. Reset & Base
+     2. Navigation Bar
+     3. Hero Section
+     4. About Section
+     5. Featured Courses
+     6. Why Choose Us
+     7. Footer
+     8. Hover Effects
+     9. Responsive (Media Queries)
+   ========================================================== */
+/*1. RESET & BASE*/
+
+/* Remove default spacing from all elements */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background (dark green gradients) and default text */
+body {
+  background-color: #04120d;
+  background-image:
+    radial-gradient(circle at 12% 15%, rgba(34, 197, 94, 0.22), transparent 35%),
+    radial-gradient(circle at 88% 25%, rgba(16, 185, 129, 0.16), transparent 40%),
+    radial-gradient(circle at 75% 85%, rgba(74, 222, 128, 0.14), transparent 42%),
+    linear-gradient(180deg, #05140f 0%, #071d16 55%, #04110d 100%);
+  background-attachment: fixed;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/*2. NAVIGATION BAR */
+
+/* Main bar: logo on the left, links in the middle, icons on the right */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 40px;
+  background-color: #043A30;
+}
+
+.home h3 {
+  margin-bottom: 12px;
+}
+
+/* Logo symbol  </>  */
+.logo-icon {
+  color: #b6d8c3;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 2.15rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* Small pill next to the logo:  cout << Dev Academy ;  */
+.code-box {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 9px 18px;
+  background-color: rgba(20, 83, 45, 0.55);
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  border-radius: 50px;
+  font-family: monospace;
+  font-size: 1.05rem;
+  color: white;
+}
+
+.code-box p {
+  margin: 0;
+}
+
+/* Navigation links list (rounded pill shape) */
+.home ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 26px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid #4ade8040;
+  border-radius: 50px;
+}
+
+.home a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+/* Active link (Home): green text with underline */
+.home li:first-child a {
+  color: #4ade80;
+  border-bottom: 2px solid #4ade80;
+  padding-bottom: 4px;
+}
+
+/* Right side of the bar: profile + bag icons */
+.nav-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  width: auto;
+  margin-left: 0;
+}
+
+.nav-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 0;
+}
+
+/* White circular icon buttons */
+.nav-profile,
+.nav-bag {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+
+/*3. HERO SECTIN*/
+
+/* Hero container: photo | main content | photo */
+.hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 40px 32px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(52, 211, 153, 0.28) 0%, rgba(52, 211, 153, 0) 32%),
+    radial-gradient(circle at 88% 55%, rgba(16, 185, 129, 0.25) 0%, rgba(16, 185, 129, 0) 38%),
+    radial-gradient(circle at 75% 88%, rgba(110, 231, 183, 0.22) 0%, rgba(110, 231, 183, 0) 35%),
+    linear-gradient(135deg, #042f1e 0%, #021a11 55%, #01110b 100%);
+}
+
+/* Center column (title, text, button, stats) */
+.hero-center {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 14px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 24px;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* "Start Learning" button */
+.hero a {
+  display: inline-block;
+  padding: 12px 26px;
+  background-color: #22c55e;
+  color: #06162b;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* Side photos (oval shape) */
+.hero-side {
+  width: 175px;
+  height: 245px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 2px solid rgba(74, 222, 128, 0.35);
+  border-radius: 100px;
+}
+
+.hero-side img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* Stats row (Active Students / Positive Reviews) */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 38px;
+}
+
+.stats h3 {
+  color: #22c55e;
+  font-size: 1.5rem;
+}
+
+/* Gold rating stars */
+.stars {
+  margin-top: 6px;
+  color: #facc15;
+  font-size: 1.05rem;
+  letter-spacing: 2px;
+}
+
+
+/*4. ABOUT SECTION */
+
+.about {
+  padding: 55px 40px;
+  text-align: center;
+  background-color: #03221F;
+}
+
+.about h2 {
+  margin-bottom: 12px;
+  font-size: 1.9rem;
+}
+
+.about p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+
+/*5. FEATURED COURSES */
+
+.featured-courses {
+  padding: 55px 40px;
+  text-align: center;
+}
+
+.featured-courses h2 {
+  margin-bottom: 28px;
+  font-size: 1.9rem;
+}
+
+/* Wrapper that places the course cards side by side */
+.courses-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Single course card */
+.course-card {
+  width: 280px;
+  padding: 22px;
+  text-align: left;
+  background-color: #03221F;
+  border: 1px solid #168A62;
+  border-radius: 10px;
+}
+
+.course-card h3 {
+  margin-bottom: 10px;
+  color: #4ade80;
+}
+
+.course-card p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+
+/*6. WHY CHOOSE US*/
+
+.why-us {
+  padding: 55px 40px;
+  text-align: center;
+  background-color: #03221F;
+}
+
+.why-us h2 {
+  margin-bottom: 20px;
+  font-size: 1.9rem;
+}
+
+.why-us ul {
+  display: inline-block;
+  list-style: none;
+  text-align: left;
+}
+
+.why-us li {
+  margin-bottom: 10px;
+  color: #cbd5e1;
+  font-size: 1rem;
+}
+
+
+/*7. FOOTER */
+
+footer {
+  padding: 25px 40px;
+  text-align: center;
+  background-color: #050f1e;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+
+/* 8. HOVER EFFECTS*/
+
+/* Nav links turn green */
+.home a:hover {
+  color: #4ade80;
+}
+
+/* Hero button gets a darker green */
+.hero a:hover {
+  background-color: #16a34a;
+}
+
+/* Course card border turns bright green */
+.course-card:hover {
+  border-color: #4ade80;
+}
+
+
+/*9. RESPONSIVE (MEDIA QUERIES) */
+
+/* Tablets and small screens: stack the hero vertically */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+  }
+}
+
+/* Phones: stack navbar and stats, shrink the title */
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px 20px;
+  }
+
+  .home ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 18px;
+    border-radius: 20px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .stats > div:first-child {
+    padding-right: 0;
+    padding-bottom: 20px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
