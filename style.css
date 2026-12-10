@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background: #0e0e0f;
+    color: white;
+}
+
+/* الحاوية: Grid لكل الكروت */
+.course-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+}
+
+/* الكارت */
+.card {
+    background: black;
+    border: 1px solid #222;
+    border-radius: 14px;
+    padding: 0 20px 18px;
+    overflow: hidden;
+    transition: border-color 0.3s;
+}
+
+.card:hover {
+    border-color: #1e6eaa;
+}
+
+/* اللوجو والتوهج */
+.logo-box {
+    height: 150px;
+    margin: 0 -20px 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, rgba(30, 110, 170, 0.5), transparent 70%);
+}
+
+.logo-box img {
+    width: 88px;
+}
+
+/* التصنيف والمدة */
+.meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #8a8a90;
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.desc {
+    font-size: 12px;
+    color: #8a8a90;
+    margin-bottom: 14px;
+}
+
+.author {
+    font-size: 12px;
+    color: #8a8a90;
+    margin-bottom: 4px;
+}
+
+.author b {
+    color: white;
+}
+
+.rating {
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.stars {
+    color: gold;
+}
+
+/* الفوتر */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px dashed #444;
+    padding-top: 14px;
+    font-size: 13px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* السهم */
+.footer a span {
+    display: inline-block;
+    margin-left: 4px;
+    color: #8a8a90;
+    transition: transform 0.3s;
+}
+
+.footer a:hover span {
+    transform: translateX(6px);
+}
+
+/* ---------- ألوان كل كورس ---------- */
+
+/* Node.js: أخضر */
+.card--node .logo-box {
+    background: radial-gradient(circle at top, rgba(60, 160, 70, 0.5), transparent 70%);
+}
+.card--node:hover {
+    border-color: #3c9f46;
+}
+
+/* Docker: أزرق */
+.card--docker .logo-box {
+    background: radial-gradient(circle at top, rgba(36, 150, 237, 0.5), transparent 70%);
+}
+.card--docker:hover {
+    border-color: #2496ed;
+}
+
+/* Cyber Security: أخضر مائل للتركواز */
+.card--cyber .logo-box {
+    background: radial-gradient(circle at top, rgba(0, 200, 150, 0.45), transparent 70%);
+}
+.card--cyber:hover {
+    border-color: #00c896;
+}
+
+/* AI: بنفسجي */
+.card--ai .logo-box {
+    background: radial-gradient(circle at top, rgba(150, 90, 230, 0.5), transparent 70%);
+}
+.card--ai:hover {
+    border-color: #965ae6;
+}
+
+ 
+.card--ccna .logo-box {
+    background: radial-gradient(circle at top, rgba(4, 159, 217, 0.5), transparent 70%);
+}
+.card--ccna:hover {
+    border-color: #049fd9;
+}
+ 
+.card--flutter .logo-box {
+    background: radial-gradient(circle at top, rgba(84, 197, 248, 0.5), transparent 70%);
+}
+.card--flutter:hover {
+    border-color: #54c5f8;
+}
+
+ 
+.card--java .logo-box {
+    background: radial-gradient(circle at top, rgba(240, 130, 30, 0.5), transparent 70%);
+}
+.card--java:hover {
+    border-color: #f0821e;
+}
