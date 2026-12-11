@@ -1,16 +1,17 @@
 /* ==========================================================
    DevAcademy - Home Page Styles
+   (Navigation bar styles are in navbar.css)
    Sections:
      1. Reset & Base
-     2. Navigation Bar
-     3. Hero Section
-     4. About Section
-     5. Featured Courses
-     6. Why Choose Us
-     7. Footer
-     8. Hover Effects
-     9. Responsive (Media Queries)
+     2. Hero Section
+     3. About Section
+     4. Featured Courses
+     5. Why Choose Us
+     6. Footer
+     7. Hover Effects
+     8. Responsive (Media Queries)
    ========================================================== */
+
 /*1. RESET & BASE*/
 
 /* Remove default spacing from all elements */
@@ -34,107 +35,7 @@ body {
 }
 
 
-/*2. NAVIGATION BAR */
-
-/* Main bar: logo on the left, links in the middle, icons on the right */
-.home {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 16px;
-  padding: 20px 40px;
-  background-color: #043A30;
-}
-
-.home h3 {
-  margin-bottom: 12px;
-}
-
-/* Logo symbol  </>  */
-.logo-icon {
-  color: #b6d8c3;
-  font-family: Consolas, "Courier New", monospace;
-  font-size: 2.15rem;
-  font-weight: 800;
-  line-height: 1;
-}
-
-/* Small pill next to the logo:  cout << Dev Academy ;  */
-.code-box {
-  position: static;
-  display: inline-flex;
-  align-items: center;
-  margin: 0;
-  padding: 9px 18px;
-  background-color: rgba(20, 83, 45, 0.55);
-  border: 1px solid rgba(74, 222, 128, 0.35);
-  border-radius: 50px;
-  font-family: monospace;
-  font-size: 1.05rem;
-  color: white;
-}
-
-.code-box p {
-  margin: 0;
-}
-
-/* Navigation links list (rounded pill shape) */
-.home ul {
-  list-style: none;
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  padding: 10px 26px;
-  background-color: rgba(255, 255, 255, 0.05);
-  border: 1px solid #4ade8040;
-  border-radius: 50px;
-}
-
-.home a {
-  color: #e2e8f0;
-  text-decoration: none;
-  font-size: 0.95rem;
-}
-
-/* Active link (Home): green text with underline */
-.home li:first-child a {
-  color: #4ade80;
-  border-bottom: 2px solid #4ade80;
-  padding-bottom: 4px;
-}
-
-/* Right side of the bar: profile + bag icons */
-.nav-right {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  width: auto;
-  margin-left: 0;
-}
-
-.nav-actions {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-left: 0;
-}
-
-/* White circular icon buttons */
-.nav-profile,
-.nav-bag {
-  width: 34px;
-  height: 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background-color: #ffffff;
-  border-radius: 50%;
-  text-decoration: none;
-}
-
-
-/*3. HERO SECTIN*/
+/*2. HERO SECTION*/
 
 /* Hero container: photo | main content | photo */
 .hero {
@@ -223,7 +124,7 @@ body {
 }
 
 
-/*4. ABOUT SECTION */
+/*3. ABOUT SECTION */
 
 .about {
   padding: 55px 40px;
@@ -244,7 +145,7 @@ body {
 }
 
 
-/*5. FEATURED COURSES */
+/*4. FEATURED COURSES */
 
 .featured-courses {
   padding: 55px 40px;
@@ -286,7 +187,7 @@ body {
 }
 
 
-/*6. WHY CHOOSE US*/
+/*5. WHY CHOOSE US*/
 
 .why-us {
   padding: 55px 40px;
@@ -312,7 +213,7 @@ body {
 }
 
 
-/*7. FOOTER */
+/*6. FOOTER */
 
 footer {
   padding: 25px 40px;
@@ -323,12 +224,7 @@ footer {
 }
 
 
-/* 8. HOVER EFFECTS*/
-
-/* Nav links turn green */
-.home a:hover {
-  color: #4ade80;
-}
+/* 7. HOVER EFFECTS*/
 
 /* Hero button gets a darker green */
 .hero a:hover {
@@ -341,7 +237,7 @@ footer {
 }
 
 
-/*9. RESPONSIVE (MEDIA QUERIES) */
+/*8. RESPONSIVE (MEDIA QUERIES) */
 
 /* Tablets and small screens: stack the hero vertically */
 @media (max-width: 900px) {
@@ -350,21 +246,8 @@ footer {
   }
 }
 
-/* Phones: stack navbar and stats, shrink the title */
+/* Phones: stack stats, shrink the title */
 @media (max-width: 768px) {
-  .home {
-    flex-direction: column;
-    gap: 14px;
-    padding: 18px 20px;
-  }
-
-  .home ul {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px 18px;
-    border-radius: 20px;
-  }
-
   .hero h1 {
     font-size: 2rem;
   }
