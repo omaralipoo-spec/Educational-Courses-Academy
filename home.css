@@ -160,15 +160,14 @@ body {
 /* Wrapper that places the course cards side by side */
 .courses-container {
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
   gap: 20px;
 }
 
-/* Single course card */
+/* Single course card (cards share the full width equally) */
 .course-card {
-  width: 280px;
-  padding: 22px;
+  flex: 1 1 250px;
+  padding: 28px;
   text-align: left;
   background-color: #03221F;
   border: 1px solid #168A62;
@@ -256,7 +255,6 @@ footer {
     flex-direction: column;
     gap: 24px;
   }
- 
 
   .stats > div:first-child {
     padding-right: 0;
