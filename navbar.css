@@ -1,0 +1,103 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 40px;
+  background-color: #043A30;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  color: #b6d8c3;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 2.15rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.code-box {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 18px;
+  background-color: rgba(20, 83, 45, 0.55);
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  border-radius: 50px;
+  font-family: monospace;
+  font-size: 1.05rem;
+  color: white;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 26px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid #4ade8040;
+  border-radius: 50px;
+}
+
+.navbar ul a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.navbar ul a:hover {
+  color: #4ade80;
+}
+
+.navbar ul a.active {
+  color: #4ade80;
+  border-bottom: 2px solid #4ade80;
+  padding-bottom: 4px;
+}
+
+.nav-right,
+.nav-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-profile,
+.nav-bag {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px 20px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 18px;
+    border-radius: 20px;
+  }
+}
