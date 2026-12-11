@@ -256,6 +256,7 @@ footer {
     flex-direction: column;
     gap: 24px;
   }
+ 
 
   .stats > div:first-child {
     padding-right: 0;
