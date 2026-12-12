@@ -169,3 +169,37 @@ h2 {
 .card--java:hover {
     border-color: #f0821e;
 }
+.courses-table {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.courses-table th,
+.courses-table td {
+  padding: 15px ;
+  text-align: center;
+  border: 1px solid rgba(84, 197, 248, 0.5);
+}
+
+.courses-table th {
+  background-color: rgba(84, 197, 248, 0.5);
+  color: white;
+}
+/* Courses table section */
+.table-section {
+  width: 100%;
+  padding: 40px 20px 80px;
+  text-align: center;
+}
+
+.table-section caption {
+  margin-bottom: 30px;
+  color: #00c896;
+  font-size: 2.6rem;
+  text-align: center;
+}
+.courses-table td:last-child{
+    color: gold;
+}
