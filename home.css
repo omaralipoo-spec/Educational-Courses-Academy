@@ -1,20 +1,4 @@
-/* ==========================================================
-   DevAcademy - Home Page Styles
-   (Navigation bar styles are in navbar.css)
-   Sections:
-     1. Reset & Base
-     2. Hero Section
-     3. About Section
-     4. Featured Courses
-     5. Why Choose Us
-     6. Footer
-     7. Hover Effects
-     8. Responsive (Media Queries)
-   ========================================================== */
-
-/*1. RESET & BASE*/
-
-/* Remove default spacing from all elements */
+ 
 * {
   margin: 0;
   padding: 0;

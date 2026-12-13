@@ -5,10 +5,10 @@
 
 body {
     margin: 0;
-    padding: 20px;
+    padding: 0%;
     background: linear-gradient(135deg, #032d25, #041c19);
     color: #f1f5f3;
-    border: 1px solid rgba(32, 200, 120, 0.2);
+    /*border: 1px solid rgba(32, 200, 120, 0.2);*/
     font-family: Arial, sans-serif;
 }
 
